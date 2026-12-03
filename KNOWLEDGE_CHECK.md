@@ -14,4 +14,4 @@ Name the Lambda function from your screenshot. Why did Chalice create this funct
 
 **Your answer:**
 
-...
+book-analyzer-dev. Chalice created this function because it serves a different function that the one from Lab 7. The function for lab 10 exists for APIs, while lab 7 dealt with s3 and ec2. Because they have different purposes, Chalice created a new function to suit the needs of lab 10
